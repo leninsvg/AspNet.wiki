@@ -8,6 +8,8 @@
 
 ### Implementacion MyAuthorizationServerProvider.cs
 
+Esta clase realiza la validacion del los usuario y genera un token
+
     using Microsoft.Owin.Security.OAuth;
     using System;
     using System.Collections.Generic;
