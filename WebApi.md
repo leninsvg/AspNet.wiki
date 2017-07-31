@@ -28,7 +28,7 @@ Esta clase realiza la validacion del los usuario y genera un token
             }
 
             /// <summary>
-            /// Valida la credencia y genera el token
+            /// Valida la credencial y genera el token
             /// </summary>
             /// <param name="context"></param>
             /// <returns></returns>
