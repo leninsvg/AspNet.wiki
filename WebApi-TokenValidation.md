@@ -173,6 +173,16 @@ Esta clase realiza la validacion del los usuario y genera un token
         }
     }
 
+### Obtencion del Token
+
+	http://localhost:xxxx/token
+	Content-Type →application/json;charset=UTF-8
+	
+	{
+		username: 'user',
+		password: 'user',
+		grant_type: 'password'
+	}
 
 ### Bibliografía
 
