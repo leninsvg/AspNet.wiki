@@ -56,6 +56,8 @@ Esta clase realiza la validacion del los usuario y genera un token
         }
     }
 
+### Implementacion Startup.cs
+
 ### Bibliografía
 
 https://www.youtube.com/watch?v=rMA69bVv0U8
