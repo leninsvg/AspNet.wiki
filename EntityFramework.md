@@ -8,3 +8,9 @@ Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, 
         {
         }
     }
+
+### Bibliografia
+
+**Consultas con Include:** https://docs.microsoft.com/en-us/ef/core/querying/related-data
+
+**Desabilitar la Carga de Relaciones EF:** https://msdn.microsoft.com/en-us/library/jj574232(v=vs.113).aspx
