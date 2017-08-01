@@ -2,7 +2,7 @@
 
 Se tiene que ctrear un servidor el cual se encarge de las notificaciones. Su creacion se la hace a travez del sitio web de Google:  https://console.firebase.google.com
 
-Una vez que se crea el servidor de aplicaciones, es nesesario localizar su llave. 
+Una vez que se crea el servidor de aplicaciones, es nesesario localizar su llave. Esta esta el la pestaña de configuracion que tiene una imagen de un engranage
 
 ### Bibliografia
 
