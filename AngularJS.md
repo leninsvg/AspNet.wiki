@@ -78,3 +78,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Auditoria:** http://www.c-sharpcorner.com/UploadFile/36985e/implementing-audit-trails-using-Asp-Net-mvc-actionfilters/
 
 **Audit Trial:** https://www.codeproject.com/Articles/34233/Implementing-Audit-history-tracking-using-Prototyp
+
+https://www.codeproject.com/Articles/1019511/Audit-trail-and-data-versioning-with-Csharp-and-MV
