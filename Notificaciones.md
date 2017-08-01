@@ -7,3 +7,4 @@ Una vez que se crea el servidor de aplicaciones, es nesesario localizar su llave
 ### Bibliografia
 
 **Notificaciones Google:** https://firebase.google.com/docs/cloud-messaging/?hl=es-419
+**Notificaciones Ionic:** https://www.ion-book.com/blog/ionic2/ionic-push-notifications/
