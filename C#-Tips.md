@@ -5,6 +5,38 @@ Son validaciones que funcionan como un if y else pequeños, para el siguiente ej
     var person = GetPerson(1);
     string res = person == null ? true : false;
 
+### Send Mail
+
+	public Email SendMailHtml(Email email)
+	{          
+		try
+		{
+			System.Net.Mail.MailMessage auxEmail = new System.Net.Mail.MailMessage();
+			auxEmail.From = new System.Net.Mail.MailAddress(Convert.ToString(ConfigurationManager.AppSettings["Mail"]));
+			auxEmail.To.Add(email.Sender); //Remitente
+			auxEmail.CC.Add(email.Transmitter); //Transmisor
+			auxEmail.Subject = email.Subject; //Asunto
+			auxEmail.Body = email.Body; //Cuerpo HTML               
+			auxEmail.IsBodyHtml = true;
+			auxEmail.Priority = System.Net.Mail.MailPriority.High;
+			
+			//Adjunta el Archivo a una Path especifico para luego ser enviado
+			System.Net.Mail.SmtpClient smtp1 = new System.Net.Mail.SmtpClient();
+			smtp1.Host = Convert.ToString(ConfigurationManager.AppSettings["ServerSMTP"]); //Servidor SMTP
+			smtp1.Port = Convert.ToInt32(ConfigurationManager.AppSettings["Port"]); //Puerto
+
+			smtp1.Credentials = new System.Net.NetworkCredential(Convert.ToString(ConfigurationManager.AppSettings["codigo"]), Convert.ToString(ConfigurationManager.AppSettings["clave"]));
+			smtp1.Send(auxEmail); // Envio mail
+			email.Sent = true; //Estado
+		}
+		catch (Exception ex)
+		{
+			log.WriteLog("Error en SendMailHtml: " + ex.Message, "Error de Proceso", "Error");
+			email.Sent = false;
+		}
+		return email;          
+	}
+
 ### Bibliografía
 
 **Audit Trial:** https://www.codeproject.com/Articles/1019511/Audit-trail-and-data-versioning-with-Csharp-and-MV
