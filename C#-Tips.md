@@ -1,0 +1,6 @@
+### Validaciones Cortas
+
+Son validaciones que funcionan como un if y else pequeños, para el siguiente ejemplo se tiene: Validan la exprecion **person == null** si preson es null retorna **true** caso contrario retorna **false**.
+
+    var person = GetPerson(1);
+    string res = person == null ? true : false;
