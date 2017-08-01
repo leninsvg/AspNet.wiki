@@ -5,7 +5,7 @@ Son validaciones que funcionan como un if y else pequeños, para el siguiente ej
     var person = GetPerson(1);
     string res = person == null ? true : false;
 
-### Send Mail
+### Envio Email
 
 	public Email SendMailHtml(Email email)
 	{          
