@@ -76,3 +76,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Tabla Angular js:** http://ng-table.com/#/pagination/demo-api
 
 **Auditoria:** http://www.c-sharpcorner.com/UploadFile/36985e/implementing-audit-trails-using-Asp-Net-mvc-actionfilters/
+
+**Audit Trial:** https://www.codeproject.com/Articles/34233/Implementing-Audit-history-tracking-using-Prototyp
