@@ -37,6 +37,19 @@ Son validaciones que funcionan como un if y else pequeños, para el siguiente ej
 		return email;          
 	}
 
+### Auditoria
+
+Estructuta de tabla auditora. Para mayor documentación dirigirse al link de la parte inferior.
+
+	ID    int    
+	KeyFieldID    int    
+	AuditActionTypeENUM    int   
+	DateTimeStamp    datetime    
+	DataModel    nvarchar(100)   
+	Changes    nvarchar(MAX)    
+	ValueBefore    nvarchar(MAX)   
+	ValueAfter    nvarchar(MAX)   
+
 ### Bibliografía
 
 **Audit Trial:** https://www.codeproject.com/Articles/1019511/Audit-trail-and-data-versioning-with-Csharp-and-MV
