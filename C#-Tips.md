@@ -1,4 +1,4 @@
-### Validaciones Cortas
+### Validaciones Cortas (If&Else anidados)
 
 Son validaciones que funcionan como un if y else pequeños, para el siguiente ejemplo se tiene la exprecion **person == null**, aqui pregunta si person es null retorna **true** caso contrario retorna **false**.
 
