@@ -6,7 +6,7 @@ Utilizado en proyectos Grandes. Este lenguge se precompila en un js el cual lueg
 
 ### Configuracion
 
-**VisualStudio:** La configuracion se la realiza a travez de las propiedades del proyecto. 
+**VisualStudio:** La configuracion se la realiza a travez de las **propiedades del proyecto**. 
 **VisualStudioCode:** Creacion archivo tsconfig.json.
 
 ### Bibliografía
