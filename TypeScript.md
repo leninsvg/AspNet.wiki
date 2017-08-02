@@ -2,7 +2,7 @@ Utilizado en proyectos Grandes. Este lenguge se precompila en un js el cual lueg
 
 ### Requisitos
 
-Descargar el paquete de TypeScript para **Visual Studio 2015** desde el siguiente link: https://www.microsoft.com/en-us/download/details.aspx?id=48593
+1. Descargar el paquete de TypeScript para **Visual Studio 2015** desde el siguiente link: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 
 ### Configuracion
 
