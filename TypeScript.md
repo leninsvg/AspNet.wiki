@@ -11,4 +11,4 @@ Utilizado en proyectos Grandes. Este lenguge se precompila en un js el cual lueg
 
 ### Bibliografía
 
-**Documentacion TypeScript(tsconfig):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+**Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
