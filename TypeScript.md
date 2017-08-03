@@ -38,8 +38,11 @@ Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser 
 
 La declaracion de variables se las hace a travez de dos formas:
     
-    let auxVariable;
-    var auxVariable;
+    let auxVariable; //Variable local. Limitada al bloque de codigo.
+    var auxVariable; //Variable global
+
+### Iteradores
+
 
 ### Bibliografía
 
