@@ -29,10 +29,17 @@ Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser 
     //Importacion Clases
     var auxPerson = new person('Lenin', 'Samaniego');
 
-**Importaciones Clase**
+**Importaciones Clase:** Este proceso es automatico. lo unico es referenciar en el archivo html los scripts generados. En el correcto orden.
 
     <script src="scripts/js/components/person.js"></script>
     <script src="scripts/js/app.js"></script>
+
+### Declaracion de Variable
+
+La declaracion de variables se las hace a travez de dos formas:
+    
+    let auxVariable;
+    var auxVariable;
 
 ### Bibliografía
 
