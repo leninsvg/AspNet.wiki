@@ -45,6 +45,18 @@ La declaracion de variables se las hace a travez de dos formas:
 
 **for:** Revizar el siguiente link: https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
 
+	let list = [4, 5, 6];
+
+	for (let i in list) {
+	   console.log(i); // "0", "1", "2", Posiciones
+	}
+
+	for (let i of list) {
+	   console.log(i); // "4", "5", "6", Objeto
+	}
+
+**in vs of:** **in ** debuelve itera el indice de la lista al indice mientras que **of** itera cada elemento de la lista 
+
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
