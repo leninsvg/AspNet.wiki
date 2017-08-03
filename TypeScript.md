@@ -11,7 +11,7 @@ Utilizado en proyectos Grandes. Este lenguge se precompila en un js, el cual es 
 
 ### Clases
 
-Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser utilizada en otro lado.
+Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser utilizada en otro lado. Archivo **person.ts**
 
     class person {
         //Constructor
@@ -24,10 +24,15 @@ Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser 
         fullName: string;
     }
 
-**Instanciar Clases**
+**Instanciar Clases:** Para instanciar una clase se lo hace desde cualquier lado. Ademas se puede tener acceso a la clase a travez de cualquier lugar. Basta con que se la haya imortado antes del sitio a ser usado. Archivo **app.ts**
 
     //Importacion Clases
     var auxPerson = new person('Lenin', 'Samaniego');
+
+**Importaciones Clase**
+
+    <script src="scripts/js/components/person.js"></script>
+    <script src="scripts/js/app.js"></script>
 
 ### Bibliografía
 
