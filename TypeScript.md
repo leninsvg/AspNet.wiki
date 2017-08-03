@@ -43,7 +43,7 @@ La declaracion de variables se las hace a travez de dos formas:
 
 ### Iteradores
 
-for, forEach, while, map.
+**for:** Revizar el siguiente link: https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
 
 ### Bibliografía
 
