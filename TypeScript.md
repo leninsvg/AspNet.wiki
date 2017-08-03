@@ -12,6 +12,7 @@ Utilizado en proyectos Grandes. Este lenguge se precompila en un js, el cual es 
 ### Clases
 
 Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser utilizada en otro lado.
+
     class person {
         //Constructor
         constructor(firstName:string, lastName: string) {
