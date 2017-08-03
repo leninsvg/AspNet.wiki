@@ -55,7 +55,7 @@ La declaracion de variables se las hace a travez de dos formas:
 	   console.log(i); // "4", "5", "6", Objeto
 	}
 
-**in vs of:** **in ** debuelve itera el indice de la lista al indice mientras que **of** itera cada elemento de la lista 
+**in vs of:** **in** debuelve itera el indice de la lista al indice mientras que **of** itera cada elemento de la lista 
 
 ### Bibliografía
 
