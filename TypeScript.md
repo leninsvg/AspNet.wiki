@@ -43,7 +43,10 @@ La declaracion de variables se las hace a travez de dos formas:
 
 ### Iteradores
 
+for, forEach, while, map.
 
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
+
+**Iteradores TypeScript:** https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
