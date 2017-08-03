@@ -8,6 +8,13 @@ Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, 
         {
         }
     }
+### Join
+        var auxJoin = ctx.Persona.Join(ctx.Empresa, pe => pe.IdEmpresa, em => em.IdEmpresa, (pe, em) => new{
+            em , pe
+        }).Select(x=> new {
+            x.em.Nombre,
+            x.pe.Identificacion
+        }).FirstOrDefault();
 
 ### Bibliografia
 
