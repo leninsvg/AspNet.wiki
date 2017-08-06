@@ -22,3 +22,5 @@ Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, 
 **Consultas con Include:** https://docs.microsoft.com/en-us/ef/core/querying/related-data
 
 **Desabilitar la Carga de Relaciones EF:** https://msdn.microsoft.com/en-us/library/jj574232(v=vs.113).aspx
+
+**EntityFramework Separar capa Entidades:** http://nullablecode.com/2013/09/splitting-entity-framework-model-classes-separate-projects/
