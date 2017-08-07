@@ -80,3 +80,5 @@ https://docs.angularjs.org/api/ng/function/angular.copy
 **Audit Trial:** https://www.codeproject.com/Articles/34233/Implementing-Audit-history-tracking-using-Prototyp
 
 https://www.codeproject.com/Articles/1019511/Audit-trail-and-data-versioning-with-Csharp-and-MV
+
+**Link Angular2:** https://www.codeproject.com/Articles/1181888/Angular-in-ASP-NET-MVC-Web-API-Part 
