@@ -33,7 +33,7 @@ El uso de los templates es para **anidar todas las validaciones de un formulario
 
 A continuacion la siguiente linea se utiliza para llamar al template
 
-        <div ng-messages-include="error-messages"></div>
+	<div ng-messages-include="error-messages"></div>
 
 **Ejemplo**
 
