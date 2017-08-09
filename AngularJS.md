@@ -1,4 +1,26 @@
+### Validaciones
 
+Para realizar las validacioens se necesita un formulario. Para en caso de no tener uno angular nos permite utilizar **ng-form** del siguiente modo.
+
+	<div ng-form="frmReferido" class="form-horizontal" novalidate>
+	</div>
+
+Una vez que se tiene el formulario la validacion tendra un formato similar al siguiente.
+
+	<div ng-class="{'has-error' : frmReferido.Identificacion.$touched && frmReferido.Identificacion.$invalid }" class="col-xs-8">
+		<input type="text" class="form-control" ng-model="persona.Identificacion" ng-blur="VerificarIdentificacion(persona.Identificacion);"
+			   ng-disabled="persona.EstadoIdentificacion"
+			   name="Identificacion"
+			   ng-minlength="minlengthIdentificacion"
+			   ng-maxlength="64"
+			   ng-pattern="patternIdentificacion"
+			   required>
+		<div class="help-block" ng-messages="frmReferido.Identificacion.$error" ng-if="frmReferido.Identificacion.$dirty || (persona.Identificacion.length>0 ? frmReferido.Identificacion.$pristine:frmReferido.Identificacion.$touched)" style="color:#a94442">
+			<p ng-message="minlength">Ingrese {{minlengthIdentificacion}} caracteres.</p>
+			<div ng-messages-include="error-messages"></div>                                    
+			<p ng-message="pattern">{{ patternMensaje }}</p>
+		</div>
+	</div>
 
 
 ### Bibliografía
