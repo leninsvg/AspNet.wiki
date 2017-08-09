@@ -19,7 +19,9 @@ Para realizar las validacioens se necesita un formulario. Para en caso de no ten
 
 Una vez que se tiene el formulario la validacion tendra un formato similar al siguiente. Una validacion trabaja con el **name** del elemento html
 
-**Template**
+#### Templates
+
+El uso de los templates es para anidar todas las validaciones de un formulario en un lugar centralizado. En este caso se utiliza un Script en el cual almacenamos nuestras validaciones. 
 
 	<script type="text/ng-template" id="error-messages">
 		<p ng-message="minlength">3 caracteres mínimo.</p>
