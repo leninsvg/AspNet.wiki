@@ -44,6 +44,8 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 		</div>
 	</div>
 
+#### Resetear la validacion de un formulario a su estado inicial
+
 ### Bibliografía
 
 **Ducumentación Validacion:** https://docs.angularjs.org/guide/forms 
