@@ -10,6 +10,8 @@
 		'ngMessages'
 	]);
 
+**Formulario de validación**
+
 Para realizar las validacioens se necesita un formulario. Para en caso de no tener uno angular nos permite utilizar **ng-form** del siguiente modo.
 
 	<div ng-form="frmReferido" class="form-horizontal" novalidate>
