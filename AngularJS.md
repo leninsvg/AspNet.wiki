@@ -46,6 +46,14 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 
 #### Resetear la validacion de un formulario a su estado inicial
 
+	//Resetea las validaciones del formulario
+	$scope.frmReferido; //hace referencia al formulario 
+    $scope.reset = function (form) {
+        form.$setPristine();
+        form.$setUntouched();
+    };
+	$scope.reset($scope.frmReferido);
+
 ### Bibliografía
 
 **Ducumentación Validacion:** https://docs.angularjs.org/guide/forms 
