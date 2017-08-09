@@ -25,7 +25,7 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 		<p ng-message="required">Campo Requerido.</p>
 		<p ng-message="email">Email no valido.</p>
 		<p ng-message="number">Campo numérico</p>
-	</script>
+	 </script>
 
 **Ejemplo**
 
