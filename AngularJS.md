@@ -21,7 +21,7 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 
 #### Templates
 
-El uso de los templates es para anidar todas las validaciones de un formulario en un lugar centralizado. En este caso se utiliza un Script en el cual almacenamos nuestras validaciones. 
+El uso de los templates es para **anidar todas las validaciones de un formulario** en un sitio centralizado. En este caso se utiliza un Script en el cual almacenamos nuestras validaciones. Para hacaer uso de un template se lo hace en funcion del **id**. Que en el ejemple es **id="error-messages"**
 
 	<script type="text/ng-template" id="error-messages">
 		<p ng-message="minlength">3 caracteres mínimo.</p>
@@ -30,6 +30,10 @@ El uso de los templates es para anidar todas las validaciones de un formulario e
 		<p ng-message="email">Email no valido.</p>
 		<p ng-message="number">Campo numérico</p>
 	</script>
+
+A continuacion la siguiente linea se utiliza para llamar al template
+
+        <div ng-messages-include="error-messages"></div>
 
 **Ejemplo**
 
