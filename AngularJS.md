@@ -1,10 +1,10 @@
-### Validaciones
+## Validaciones
 
-**Requisitos**
+### Requisitos
 
 1. AngularJS.Messages
 
-**Importaciones**
+### Importaciones
 
 	var app = angular.module('app', [
 		'ngMessages'
@@ -45,6 +45,10 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 	</div>
 
 ### Bibliografía
+
+**Ducumentación Validacion:** https://docs.angularjs.org/guide/forms 
+
+### Bibliografía General
 
 Welcome to the Project-Angular-.Net wiki!
 
