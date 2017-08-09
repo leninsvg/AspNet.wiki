@@ -1,11 +1,33 @@
 ### Validaciones
 
+**Requisitos**
+
+1. AngularJS.Messages
+
+**Importaciones**
+
+	var app = angular.module('app', [
+		'ngMessages'
+	]);
+
 Para realizar las validacioens se necesita un formulario. Para en caso de no tener uno angular nos permite utilizar **ng-form** del siguiente modo.
 
 	<div ng-form="frmReferido" class="form-horizontal" novalidate>
 	</div>
 
-Una vez que se tiene el formulario la validacion tendra un formato similar al siguiente.
+Una vez que se tiene el formulario la validacion tendra un formato similar al siguiente. Una validacion trabaja con el **name** del elemento html
+
+**Template**
+
+        <script type="text/ng-template" id="error-messages">
+		<p ng-message="minlength">3 caracteres mínimo.</p>
+		<p ng-message="maxlength">Excedió el número de caracteres permitidos.</p>
+		<p ng-message="required">Campo Requerido.</p>
+		<p ng-message="email">Email no valido.</p>
+		<p ng-message="number">Campo numérico</p>
+	</script>
+
+**Ejemplo**
 
 	<div ng-class="{'has-error' : frmReferido.Identificacion.$touched && frmReferido.Identificacion.$invalid }" class="col-xs-8">
 		<input type="text" class="form-control" ng-model="persona.Identificacion" ng-blur="VerificarIdentificacion(persona.Identificacion);"
