@@ -44,7 +44,6 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 		</div>
 	</div>
 
-
 ### Bibliografía
 
 Welcome to the Project-Angular-.Net wiki!
