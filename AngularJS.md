@@ -46,7 +46,7 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 		</div>
 	</div>
 
-#### Resetear la validacion de un formulario a su estado inicial
+### Resetear la validacion de un formulario a su estado inicial
 
 	//Resetea las validaciones del formulario
 	$scope.frmReferido; //hace referencia al formulario 
