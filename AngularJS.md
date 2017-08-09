@@ -19,13 +19,13 @@ Una vez que se tiene el formulario la validacion tendra un formato similar al si
 
 **Template**
 
-        <script type="text/ng-template" id="error-messages">
+	<script type="text/ng-template" id="error-messages">
 		<p ng-message="minlength">3 caracteres mínimo.</p>
 		<p ng-message="maxlength">Excedió el número de caracteres permitidos.</p>
 		<p ng-message="required">Campo Requerido.</p>
 		<p ng-message="email">Email no valido.</p>
 		<p ng-message="number">Campo numérico</p>
-	 </script>
+	</script>
 
 **Ejemplo**
 
