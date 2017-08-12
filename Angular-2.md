@@ -1,9 +1,10 @@
 ### Angular 2 en Visual Studio
 
-#### Requisitos
+#### Requisitos (versiones actuales)
 
 1. Instalacion Node: https://nodejs.org/es/
-1. Instalacion type Script para visual studio: 
+1. Instalacion NPM - incluido en Node
+1. Instalacion type Script para visual studio: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 
 #### Instalacion
 
