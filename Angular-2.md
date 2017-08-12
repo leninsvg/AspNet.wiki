@@ -1,6 +1,7 @@
-### Instalacion
+### Angular 2 en Visual Studio
 
 1. Descargar el proyecto **quickstart** del siguiente link: https://github.com/angular/quickstart
+1. Copiar **src, bs-config.json, package.json, tslint.json** en el Proyecto de visual Estudio
 
 
 ### Bibliografia
