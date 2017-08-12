@@ -3,7 +3,7 @@
 1. Crear un proyecto web en Visual Studio
 1. Descargar el proyecto **quickstart** del siguiente link: https://github.com/angular/quickstart
 1. Copiar **src, bs-config.json, package.json, tslint.json** en el Proyecto de visual Estudio
-1. En el archivo index.html ubicado en la carpta src. Modificar las siguientes lineas:
+1. Modificar los siguientes archivos. Modificar las lineas respectivas dejándolas del siguiente modo:
 
 **index.html**
 
@@ -13,7 +13,13 @@
 	<script src="/node_modules/zone.js/dist/zone.js"></script>
 	<script src="/node_modules/systemjs/dist/system.src.js"></script>
 
+**system.config.js**
 
+	'npm:': '/node_modules/'
+
+**tsconfig.json adicion linea**
+
+	"compileOnSave" : true
 
 ### Bibliografia
 
