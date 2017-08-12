@@ -1,5 +1,12 @@
 ### Angular 2 en Visual Studio
 
+#### Requisitos
+
+1. Instalacion Node: https://nodejs.org/es/
+1. Instalacion type Script para visual studio: 
+
+#### Instalacion
+
 1. Crear un proyecto web en Visual Studio
 1. Descargar el proyecto **quickstart** del siguiente link: https://github.com/angular/quickstart
 1. Copiar **src, bs-config.json, package.json, tslint.json** en el Proyecto de visual Estudio
