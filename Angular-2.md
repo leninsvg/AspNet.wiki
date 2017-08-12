@@ -3,7 +3,7 @@
 #### Requisitos (versiones actuales)
 
 1. Instalacion Node: https://nodejs.org/es/
-1. Instalacion NPM - incluido en Node en caso de tener instalado npm y node el siguiente link muestra como **actualizar npm**: https://stackoverflow.com/questions/18412129/how-do-i-update-node-and-npm-on-windows
+1. **Instalacion o Actualizacion** NPM - incluido en Node en caso de tener instalado npm y node el siguiente link muestra como **actualizar npm**: https://stackoverflow.com/questions/18412129/how-do-i-update-node-and-npm-on-windows
 1. Instalacion type Script para visual studio: https://www.microsoft.com/en-us/download/details.aspx?id=48593
 
 #### Instalacion
