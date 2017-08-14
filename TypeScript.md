@@ -26,13 +26,7 @@ Las clases en TypeScritp son utilizadas del siguiente modo. Una clase puede ser 
 
 **Instanciar Clases:** Para instanciar una clase se lo hace desde cualquier lado. Ademas se puede tener acceso a la clase a travez de cualquier lugar. Basta con que se la haya imortado antes del sitio a ser usado. Archivo **app.ts**
 
-    //Importacion Clases
     var auxPerson = new person('Lenin', 'Samaniego');
-
-**Importaciones Clase:** Este proceso es automatico. lo unico es referenciar en el archivo html los scripts generados. En el correcto orden.
-
-    <script src="scripts/js/components/person.js"></script>
-    <script src="scripts/js/app.js"></script>
 
 ### Declaracion de Variable
 
