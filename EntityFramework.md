@@ -16,7 +16,9 @@ Muchas veses se tiene que cuando se carga las relaciones, en los servicios rest 
 		} 
 	}
 
-**Carga de Entidades Relacionadas:** Una qvez que se desactiva la carga dinamica de relaciones el siguiente codigo muestra como cargar las relaciones de un objeto
+#### Carga de Entidades Relacionadas (Explicitly Loading)
+
+Una vez que se desactiva la carga dinamica de relaciones. El siguiente codigo muestra como cargar las relaciones de un objeto.
 
 	using (var context = new BloggingContext()) 
 	{ 
