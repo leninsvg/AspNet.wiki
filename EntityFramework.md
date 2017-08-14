@@ -4,7 +4,7 @@ Define la forma en que se carga las relaciones de una consulta en EF. Para mayor
 
 #### Desabilitar lazy loading
 
-Muchas veses se tiene que cuando se carga las relaciones, en los servicios rest tenemos un problemas de **referencia circular**. El siguiente codigo desabilita la carga dinamica de entidades relacionadas.
+Muchas veses se tiene que cuando se carga las relaciones, en los servicios rest tenemos problemas de **referencia circular**. El siguiente codigo desabilita la carga dinamica de entidades relacionadas.
 
 **Archivo Que almacena el context:** Cuando se inporta un modelo con EF se autogenera una clase que contiene el context de un proyecto. En esta clase hay que buscar la carga dinammica de entidades y desabilitarla.
 
