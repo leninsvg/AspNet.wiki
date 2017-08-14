@@ -1,8 +1,8 @@
-### Carga de relaciones EF
+## Carga de relaciones EF
 
 Define la forma en que se carga las relaciones de una consulta en EF. Para mayor informacion revice el siguiente link https://msdn.microsoft.com/en-us/library/jj574232(v=vs.113).aspx
 
-#### Desabilitar lazy loading
+### Desabilitar lazy loading
 
 Muchas veses se tiene que cuando se carga las relaciones, en los servicios rest tenemos problemas de **referencia circular**. El siguiente codigo desabilita la carga dinamica de entidades relacionadas.
 
@@ -16,7 +16,7 @@ Muchas veses se tiene que cuando se carga las relaciones, en los servicios rest 
 		} 
 	}
 
-#### Carga de Entidades Relacionadas (Explicitly Loading)
+### Carga explicita de Entidades Relacionadas (Explicitly Loading)
 
 Una vez que se desactiva la carga dinamica de relaciones. El siguiente codigo muestra como cargar las relaciones de un objeto.
 
@@ -40,7 +40,7 @@ Una vez que se desactiva la carga dinamica de relaciones. El siguiente codigo mu
 		context.Entry(blog).Collection("Posts").Load(); 
 	}
 
-### Transacciones en Segundo Plano
+## Transacciones en Segundo Plano
 Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, es prevenir que se bloquee la base de datos ante grandes operaciones.
 
     using (new TransactionScope(TransactionScopeOption.RequiresNew, new TransactionOptions() { IsolationLevel = IsolationLevel.ReadUncommitted }))
@@ -49,7 +49,7 @@ Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, 
         {
         }
     }
-### Join
+## Join
 
     var auxJoin = ctx.Persona.Join(ctx.Empresa, pe => pe.IdEmpresa, em => em.IdEmpresa, (pe, em) => new{
         em , pe
@@ -58,7 +58,7 @@ Este tipo de transacciones se enjecutan en segundo plano. La finalidad de esto, 
         x.pe.Identificacion
     }).FirstOrDefault();
 
-### Bibliografia
+## Bibliografia
 
 **Consultas con Include:** https://docs.microsoft.com/en-us/ef/core/querying/related-data
 
