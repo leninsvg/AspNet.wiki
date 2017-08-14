@@ -68,8 +68,6 @@ A continuacion la siguiente linea se utiliza para llamar al template
 
 ### Bibliografía General
 
-Welcome to the Project-Angular-.Net wiki!
-
 Content-type: application/json; charset=utf-8
 
 **Customisar NavBar**
