@@ -33,7 +33,7 @@
 
 	"compileOnSave" : true
 
-**Recuperar Paquetes:** Click derecho en packages.json y seleccionar Recuperar paqueteds
+**Recuperar Paquetes:** Click derecho en package.json y seleccionar Recuperar paqueteds
 
 **Reiniciar el Visual Studio**
 
