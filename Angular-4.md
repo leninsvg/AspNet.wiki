@@ -11,7 +11,7 @@
 1. Copiar **src, bs-config.json, package.json, tslint.json** en el Proyecto de visual Estudio.
 1. Incluir los archivos copiados en Visual Studio.
 
-![Archivos](incluirarchivos)
+![IncluirArchivos](https://user-images.githubusercontent.com/13632034/29537550-c232f596-8687-11e7-9de6-9e6ad3e8f7ce.PNG)
 
 1. Modificar los siguientes archivos. Modificar las lineas respectivas dejándolas del siguiente modo:
 
