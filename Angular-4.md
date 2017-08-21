@@ -8,7 +8,7 @@
 
 1. Crear un proyecto web en Visual Studio
 1. Descargar el proyecto tutorial del angular 4 desde su pagina oficial: https://angular.io/generated/zips/toh-pt2/toh-pt2.zip
-1. Copiar **src, bs-config.json, package.json, tslint.json** en el Proyecto de visual Estudio.
+1. Copiar **src, bs-config.json, e2e-spec.ts, package.json, tslint.json** en el Proyecto de visual Estudio.
 1. Incluir los archivos copiados en Visual Studio.
 
 ![IncluirArchivos](https://user-images.githubusercontent.com/13632034/29537550-c232f596-8687-11e7-9de6-9e6ad3e8f7ce.PNG)
