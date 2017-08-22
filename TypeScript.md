@@ -56,3 +56,5 @@ La declaracion de variables se las hace a travez de dos formas:
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
 
 **Iteradores TypeScript:** https://www.typescriptlang.org/docs/handbook/iterators-and-generators.html
+
+**Type Script:** https://www.udemy.com/curso-de-angular-4-desde-cero-hasta-profesional/learn/v4/t/lecture/6807038?start=15
