@@ -2,6 +2,10 @@
 
 	Content-type: application/json; charset=utf-8
 
+## Cursos pendientes
+
+**AspNetCore Angular 4:** https://www.udemy.com/aspnet-core-angular/ 
+
 ## Bibliografia
 
 **Bootstrap 4:** https://getbootstrap.com/docs/4.0/getting-started/introduction/
