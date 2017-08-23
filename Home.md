@@ -6,6 +6,8 @@
 
 **AspNetCore Angular 4:** https://www.udemy.com/aspnet-core-angular/ 
 
+**Python:** https://www.udemy.com/python-3-al-completo-desde-cero/
+
 ## Bibliografia
 
 **Bootstrap 4:** https://getbootstrap.com/docs/4.0/getting-started/introduction/
