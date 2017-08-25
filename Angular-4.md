@@ -37,6 +37,11 @@
 
 **Reiniciar el Visual Studio**
 
+## Routing
+
+Para habilitar el routing en visual studio es editar la seccion del **WebConfig**
+
+**añadir en el tag _system.webServer_**
 
 # Bibliografia
 
