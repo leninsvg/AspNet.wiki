@@ -39,7 +39,7 @@
 
 ## Routing
 
-Para habilitar el routing en visual studio es editar la seccion del **WebConfig**
+Para habilitar el routing en visual studio es editar la seccion del **WebConfig** el tag **<system.webServer></system.webServer>**
 
 	<system.webServer>
 	<rewrite>
