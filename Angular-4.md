@@ -39,7 +39,9 @@
 
 ## Routing
 
-Para habilitar el routing en visual studio es editar la seccion del **WebConfig** el tag **<system.webServer></system.webServer>**
+### Configuracion VisualStudio
+
+Para habilitar el routing en visual studio editar la seccion del **WebConfig** el tag **<system.webServer></system.webServer>**
 
 	<system.webServer>
 	<rewrite>
@@ -61,6 +63,8 @@ Para habilitar el routing en visual studio es editar la seccion del **WebConfig*
 		preCondition="managedHandler"/>
 	</modules>
 	</system.webServer>
+
+### AuthGuard
 
 # Bibliografia
 
