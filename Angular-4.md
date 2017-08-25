@@ -69,3 +69,5 @@ Para habilitar el routing en visual studio es editar la seccion del **WebConfig*
 **Configuracion Angular 2,4 en visual studio:** https://angular.io/guide/visual-studio-2015#!#build-and-run
 
 **Instalacion Angular 4:** http://victorroblesweb.es/2017/03/28/instalar-angular-4-paso-paso/
+
+**Rutes Angular4:** https://angular.io/api/router/Routes
