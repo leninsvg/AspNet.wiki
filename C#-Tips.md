@@ -50,6 +50,19 @@ Estructuta de tabla auditora. Para mayor documentación dirigirse al link de la 
 	ValueBefore    nvarchar(MAX)   
 	ValueAfter    nvarchar(MAX)   
 
+### Mapeo de Entidades
+
+Nuget PackageManager **AutoMapper**
+
+    using (var db = new Data.StoreDataBase.ModelStoreContainer())
+    {
+        List<Product> listProduct = null;
+        listProduct = Mapper.Map<ICollection<Data.StoreDataBase.Product>, List<Product>>(db.Product.ToList());
+    }
+
+
 ### Bibliografía
 
 **Audit Trial:** https://www.codeproject.com/Articles/1019511/Audit-trail-and-data-versioning-with-Csharp-and-MV
+
+**Mapper Documentacion:** https://github.com/AutoMapper/AutoMapper/wiki/Lists-and-arrays
