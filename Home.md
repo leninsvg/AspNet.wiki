@@ -8,13 +8,11 @@
 
 **Python:** https://www.udemy.com/python-3-al-completo-desde-cero/
 
-**Angular Material:** 
-
 **Cursos Google:** https://cursos.formacionactivate.es
 
 ## Bibliografia
 
 **Bootstrap 4:** https://getbootstrap.com/docs/4.0/getting-started/introduction/
 
-**Angular Material:**https://material.angular.io/components
+**Angular Material:** https://material.angular.io/components
 
