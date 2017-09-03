@@ -58,6 +58,14 @@ La declaracion de variables se las hace a travez de dos formas:
 
     let texto = `Hola ${a} 
                 ${b}`
+### Destructuracion de Objetos
+
+    let avenger= {
+        nombre:'Lenin',
+        claver:'clave',
+        poder:'Juegos'
+    }
+    let { nombre, clave, poder } = avenger;
 
 ### Bibliografía
 
