@@ -57,7 +57,9 @@ La declaracion de variables se las hace a travez de dos formas:
     let b= 2;
 
     let texto = `Hola ${a} 
-                ${b}`
+                ${b}`;
+    console.log(texto);
+
 ### Destructuracion de Objetos
 
     let avenger= {
@@ -66,6 +68,7 @@ La declaracion de variables se las hace a travez de dos formas:
         poder:'Juegos'
     }
     let { nombre, clave, poder } = avenger;
+    console.log(nombre,clave,poder);
 
 ### Bibliografía
 
