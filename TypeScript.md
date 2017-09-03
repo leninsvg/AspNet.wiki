@@ -51,6 +51,14 @@ La declaracion de variables se las hace a travez de dos formas:
 
 **in vs of:** **in** debuelve itera el indice de la lista al indice mientras que **of** itera cada elemento de la lista 
 
+### Templates Literales
+
+    let a= 1;
+    let b= 2;
+
+    let texto = `Hola ${a} 
+                ${b}`
+
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
