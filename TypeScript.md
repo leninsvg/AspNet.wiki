@@ -1,3 +1,5 @@
+# Temario
+
 Utilizado en proyectos Grandes. Este lenguge se precompila en un js, el cual es referenciado en la pagina HTML que lo ocupe. Type Script es Java Script que quiere decir type Script Soporta cualquier instruccion de JavaScript.
 
 ### Requisitos
@@ -70,7 +72,7 @@ La declaracion de variables se las hace a travez de dos formas:
     let { nombre, clave, poder } = avenger;
     console.log(nombre,clave,poder);
 
-### [Modulos](Modulos)
+### Modulos
 
 Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript para la utilizacion de un modulo se utiliza la palabra reservada **export**. Y para la importacion se utiliza la siguiente sintaxis: **import { Elementos a Importar } from './Path que contiene los elementos a importar'**
 
