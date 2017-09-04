@@ -1,9 +1,5 @@
 # Temario
 
- ===[[Modulos]]===
-
- [Modulos](#Modulos)
-
 
 Utilizado en proyectos Grandes. Este lenguge se precompila en un js, el cual es referenciado en la pagina HTML que lo ocupe. Type Script es Java Script que quiere decir type Script Soporta cualquier instruccion de JavaScript.
 
