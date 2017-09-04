@@ -76,6 +76,29 @@ Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript pa
 
 **export:** Este prefijo se utiliza para indicar que es una clase publica la cual es exportable por otras clases.
 
+**person.ts**
+
+    export class Person{
+        firstName:string;
+        lastName:string;
+        age:number;
+        constructor(firstName:string, age:number){
+            this.firstName=firstName;
+            this.age=age;
+        }
+        printPerson(){
+            console.log(`Persona: 
+            Primer Nombre: ${this.firstName}, Segundo Nombre: ${this.lastName}, Edad: ${this.age}`);
+        }
+    }
+    export class Estudent{
+        level:string;
+    }
+
+**Uso Import**
+
+    import { Person, Estudent  } from './Person';
+
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
