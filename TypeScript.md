@@ -95,9 +95,19 @@ Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript pa
         level:string;
     }
 
-**Uso Import**
 
+
+**Anidacion de importaciones index.ts**
+
+    export {Person} from './Person';
+    export {Car} from './Car';
+    export {Work} from './Work';
+
+**Uso Import**
+    //Uso comun
     import { Person, Estudent  } from './Person';
+    //Uso de anidacion
+    import { Person, Car, Work } from './index';
 
 ### Bibliografía
 
