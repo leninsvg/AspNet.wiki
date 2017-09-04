@@ -70,6 +70,10 @@ La declaracion de variables se las hace a travez de dos formas:
     let { nombre, clave, poder } = avenger;
     console.log(nombre,clave,poder);
 
+### Modulos
+
+Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript para la utilizacion de un modulo se utiliza la palabra reservada **export**. Y para la importacion se utiliza la siguiente sintaxis: **import {} from './clase'**
+
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
