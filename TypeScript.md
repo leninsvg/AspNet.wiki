@@ -104,6 +104,7 @@ Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript pa
     export {Work} from './Work';
 
 **Uso Import**
+
     //Uso comun
     import { Person, Estudent  } from './Person';
     //Uso de anidacion
