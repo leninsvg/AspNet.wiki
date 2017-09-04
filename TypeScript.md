@@ -72,7 +72,7 @@ La declaracion de variables se las hace a travez de dos formas:
 
 ### Modulos
 
-Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript para la utilizacion de un modulo se utiliza la palabra reservada **export**. Y para la importacion se utiliza la siguiente sintaxis: **import { Elementos a Importar } from './clase'**
+Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript para la utilizacion de un modulo se utiliza la palabra reservada **export**. Y para la importacion se utiliza la siguiente sintaxis: **import { Elementos a Importar } from './Path que contiene los elementos a importar'**
 
 **export:** Este prefijo se utiliza para indicar que es una clase publica la cual es exportable por otras clases.
 
