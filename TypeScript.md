@@ -113,6 +113,30 @@ Un modulo permite solo los JS nesesarios que el ususario usara. En TypeScript pa
     //Uso de anidacion
     import { Person, Car, Work } from './index';
 
+### Decoradores
+
+Son funciones las cuales se acoplan a una clase.
+
+    //En tsconfig.json habilitar experimentalDecorators
+
+    function consola (constructor:Function ){
+        console.log( constructor );
+    }
+
+    @consola
+    class Villano{
+        constructor( public nombre:string ){
+
+        }
+    }
+
+
+    {
+        "compilerOptions":{
+            "experimentalDecorators":true
+        }
+    }
+
 ### Bibliografía
 
 **Documentacion TypeScript(tsconfig.json):** http://www.typescriptlang.org/docs/handbook/tsconfig-json.html
