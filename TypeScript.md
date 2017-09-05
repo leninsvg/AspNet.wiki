@@ -130,6 +130,7 @@ Son funciones las cuales se acoplan a una clase.
         }
     }
 
+**tsconfig.json**
 
     {
         "compilerOptions":{
