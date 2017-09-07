@@ -19,3 +19,5 @@
 **AspNet Core: (Servidor)** https://docs.microsoft.com/en-us/aspnet/core/publishing/iis
 
 **AspNetCore: (Run TDD)** https://github.com/damienbod/AngularWebpackVisualStudio/blob/master/README.md
+
+**Angular BlockUI:** https://github.com/kuuurt13/ng-block-ui
