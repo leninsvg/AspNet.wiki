@@ -21,3 +21,5 @@
 **AspNetCore: (Run TDD)** https://github.com/damienbod/AngularWebpackVisualStudio/blob/master/README.md
 
 **Angular BlockUI:** https://github.com/kuuurt13/ng-block-ui
+
+**Angular Toaster2:** https://www.npmjs.com/package/ng2-toastr
