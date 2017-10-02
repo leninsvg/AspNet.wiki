@@ -76,4 +76,6 @@ Para habilitar el routing en visual studio editar la seccion del **WebConfig** e
 
 **Rutes Angular4:** https://angular.io/api/router/Routes
 
+**Angular 2 Confirm:** https://github.com/craftpip/angular-confirm
+
 **Todo Sobre Rutas Angular4:** https://angular.io/guide/router
